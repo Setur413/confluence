@@ -25,3 +25,9 @@ R12. Institutional footprint. Big institutions cannot buy or sell everything at 
         ◦ If a candle body closes fully through the institutional zone, the zone has failed and the setup is cancelled.
         ◦ A sweep with no displacement after it is not enough, so the state stays Yellow.
     • Grade: each signal gets A, B or C by counting confluences (bias, sweep, displacement, OB and FVG overlap, discount or premium, higher timeframe zone, killzone). Only A and B can be Blue. The 1.5 and 20 values are starting defaults, to be tuned by backtesting.
+
+Data rules (added 6 Dec 2026)
+
+D1. Ignore candles from times when the market is closed. Gold closes Friday 17:00 New York time and reopens Sunday 18:00 New York time. Forex reopens Sunday 17:00 New York time. The feed fills this time with flat fake candles. The times follow US daylight saving.
+
+D2. Build our own larger candles. 3-minute candles come from 1-minute candles. 4-hour and daily candles come from 1-hour candles and start at 17:00 New York time (provisional, to be confirmed against the TradingView chart). A built candle is complete only when all its time has passed.

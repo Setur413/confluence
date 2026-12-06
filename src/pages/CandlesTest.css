@@ -1,0 +1,73 @@
+.page {
+  text-align: left;
+  padding: 24px;
+}
+
+.page h1 {
+  margin: 0 0 8px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.controls select,
+.controls button {
+  font: inherit;
+  padding: 6px 12px;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.controls button {
+  cursor: pointer;
+}
+
+.controls button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.status {
+  margin: 8px 0;
+  color: var(--text-h);
+}
+
+.status.error {
+  color: #b42318;
+}
+
+.hint {
+  color: var(--text);
+  font-size: 0.9em;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.candles {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+
+.candles th,
+.candles td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.candles th:first-child,
+.candles td:first-child {
+  text-align: left;
+}
