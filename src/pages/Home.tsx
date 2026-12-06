@@ -14,6 +14,9 @@ export default function Home() {
       <p>
         <Link to="/builder-test">Open the candle builder test page</Link>
       </p>
+      <p>
+        <Link to="/structure-test">Open the structure test page</Link>
+      </p>
     </div>
   )
 }

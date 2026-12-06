@@ -3,6 +3,7 @@ import Home from './pages/Home'
 import CandlesTest from './pages/CandlesTest'
 import NewsTest from './pages/NewsTest'
 import BuilderTest from './pages/BuilderTest'
+import StructureTest from './pages/StructureTest'
 
 const rootRoute = createRootRoute({
   component: () => (
@@ -12,6 +13,7 @@ const rootRoute = createRootRoute({
         <Link to="/candles-test">Candles test</Link>
         <Link to="/news-test">News test</Link>
         <Link to="/builder-test">Builder test</Link>
+        <Link to="/structure-test">Structure test</Link>
       </nav>
       <Outlet />
     </>
@@ -37,7 +39,19 @@ const builderTestRoute = createRoute({
   component: BuilderTest,
 })
 
-const routeTree = rootRoute.addChildren([homeRoute, candlesTestRoute, newsTestRoute, builderTestRoute])
+const structureTestRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/structure-test',
+  component: StructureTest,
+})
+
+const routeTree = rootRoute.addChildren([
+  homeRoute,
+  candlesTestRoute,
+  newsTestRoute,
+  builderTestRoute,
+  structureTestRoute,
+])
 
 export const router = createRouter({ routeTree })
 

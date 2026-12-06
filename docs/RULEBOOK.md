@@ -31,3 +31,7 @@ Data rules (added 6 Dec 2026)
 D1. Ignore candles from times when the market is closed. Gold closes Friday 17:00 New York time and reopens Sunday 18:00 New York time. Forex reopens Sunday 17:00 New York time. The feed fills this time with flat fake candles. The times follow US daylight saving.
 
 D2. Build our own larger candles. 3-minute candles come from 1-minute candles. 4-hour and daily candles come from 1-hour candles and start at 17:00 New York time (provisional, to be confirmed against the TradingView chart). A built candle is complete only when all its time has passed.
+
+Clarifications to R2 (added 6 Dec 2026)
+
+A swing needs 3 candles on each side with strictly higher highs or lower lows. Equal values do not count. A swing is known only after those 3 candles have closed. The last swing means the most recent confirmed swing. Only a candle body close counts as a break. With no trend yet, the first break is a BOS and sets the trend. After a break, that swing is used up until a new swing of the same kind is confirmed. Candles that are still forming are never used.
